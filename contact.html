@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — wave.fn</title>
+  <meta name="description" content="Get in touch with wave.fn. Questions, feedback, or collaboration ideas welcome." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" href="assets/logo.png" type="image/png" />
+</head>
+<body>
+  <nav class="nav">
+    <a href="index.html" class="logo">
+      <img src="assets/logo.png" alt="wave.fn logo" />
+      wave<span>.fn</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="plugins.html">Plugins</a></li>
+      <li><a href="extensions.html">Extensions</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+    <a href="plugins.html" class="nav-cta">Explore Plugins</a>
+    <button class="menu-toggle" aria-label="Menu">☰</button>
+  </nav>
+
+  <section class="page-hero">
+    <h1>Contact</h1>
+    <p>Questions, feedback, or ideas? We’d love to hear from you.</p>
+  </section>
+
+  <section class="section" style="padding-top:1rem;">
+    <div class="section-inner" style="display:flex;justify-content:center;">
+      <form action="https://formsubmit.co/adi8888kumar@gmail.com" class="contact-form" methods="POST">
+        <div class="form-group">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Your name" required />
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required />
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" placeholder="What’s on your mind?" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary" style="align-self:flex-start;">
+          Send message
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <section class="section support-section" style="padding-top:2rem;">
+    <div class="section-inner">
+      <div class="support-card">
+        <div class="coffee-icon">☕</div>
+        <div>
+          <h3>Support wave.fn</h3>
+          <p>If you enjoy the tools, a coffee helps keep development going.</p>
+          <a href="https://paypal.me/AdityaKumarHamirpur" target="_blank" rel="noopener" class="btn btn-coffee">☕ Buy me a coffee</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">
+          <img src="assets/logo.png" alt="wave.fn" />
+          wave<span>.fn</span>
+        </a>
+        <p>Creative tools for sound and focus. Built with intention.</p>
+      </div>
+      <div>
+        <h4>Products</h4>
+        <ul>
+          <li><a href="plugins.html">VST Plugins</a></li>
+          <li><a href="extensions.html">Chrome Extensions</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Connect</h4>
+        <ul>
+          <li><a href="https://www.linkedin.com/in/aditya-kumar-wavefn">LinkedIn</a></li>
+          <li><a href="https://www.instagram.com/killerchiller_beats?igsh=cjQ1ODAyYzRyNWZr">Instagram</a></li>
+          <li><a href="https://paypal.me/AdityaKumarHamirpur" target="_blank" rel="noopener">Buy me a coffee</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 wave.fn. All rights reserved.</span>
+      <span>Made for creators.</span>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
