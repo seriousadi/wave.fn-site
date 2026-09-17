@@ -3,8 +3,28 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Extensions — wave.fn</title>
-  <meta name="description" content="Chrome extensions by wave.fn. Start with Site Blocker — simple, effective website blocking." />
+  <title>Extensions — wave.fn | Audio Meter & Site Blocker</title>
+  <meta name="description" content="Free Chrome extensions by wave.fn: Audio Meter (real-time peak, LUFS, stereo & spectrum) and Site Blocker (one-click website blocking for focus)." />
+  <meta name="robots" content="index, follow" />
+  <meta name="author" content="wave.fn" />
+  <meta name="theme-color" content="#07060c" />
+  <link rel="canonical" href="https://wavefn.co.in/extensions.html" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="wave.fn" />
+  <meta property="og:title" content="Extensions — wave.fn | Audio Meter & Site Blocker" />
+  <meta property="og:description" content="Free Chrome extensions by wave.fn: Audio Meter (real-time peak, LUFS, stereo & spectrum) and Site Blocker (one-click website blocking for focus)." />
+  <meta property="og:url" content="https://wavefn.co.in/extensions.html" />
+  <meta property="og:image" content="https://wavefn.co.in/assets/logo.png" />
+  <meta property="og:image:alt" content="wave.fn logo" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Extensions — wave.fn | Audio Meter & Site Blocker" />
+  <meta name="twitter:description" content="Free Chrome extensions by wave.fn: Audio Meter (real-time peak, LUFS, stereo & spectrum) and Site Blocker (one-click website blocking for focus)." />
+  <meta name="twitter:image" content="https://wavefn.co.in/assets/logo.png" />
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
@@ -30,12 +50,50 @@
 
   <section class="page-hero">
     <h1>Extensions</h1>
-    <p>Lightweight browser tools that help you stay focused and in control.</p>
+    <p>Lightweight browser tools that help you stay focused and in control of your sound.</p>
   </section>
 
   <section class="section" style="padding-top:2rem;">
     <div class="section-inner">
-      <div class="plugin-detail">
+
+      <!-- Audio Meter (new) -->
+      <div class="plugin-detail" id="audio-meter">
+        <div class="plugin-detail-visual">
+          <div style="width:100%;aspect-ratio:16/10;background:linear-gradient(145deg,#16131f,#0e0c16);border-radius:10px;border:1px solid rgba(255,255,255,0.06);display:flex;flex-direction:column;align-items:center;justify-content:center;color:var(--text-muted);gap:0.6rem;">
+            <span style="font-size:3rem;">📊</span>
+            <span style="font-weight:600;">Audio Meter</span>
+          </div>
+        </div>
+
+        <div class="plugin-detail-info">
+          <span class="featured-tag">New · Chrome Extension</span>
+          <h2>Audio Meter</h2>
+          <p style="color:var(--text-muted);margin-bottom:1rem;">
+            Floating real-time audio meter for any Chrome tab. Peak levels, approximate LUFS, stereo imaging, goniometer, and a 96-band spectrum analyzer — all processed locally.
+          </p>
+
+          <ul class="plugin-features">
+            <li>Peak meters (L/R) with peak-hold</li>
+            <li>VU and approximate LUFS levels</li>
+            <li>Stereo correlation &amp; width</li>
+            <li>Goniometer (Lissajous) visualization</li>
+            <li>96-band logarithmic spectrum analyzer</li>
+            <li>Draggable, collapsible, auto-hides when silent</li>
+          </ul>
+
+          <div class="hero-actions">
+            <a href="https://chromewebstore.google.com/detail/audio-meter-stereo-lufs-e/kbklmemdjfnfailkdojecfniedgpfmma" target="_blank" rel="noopener" class="btn btn-primary">
+              Add to Chrome →
+            </a>
+            <a href="contact.html" class="btn btn-ghost">Feedback</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="wave-line"></div>
+
+      <!-- Site Blocker -->
+      <div class="plugin-detail" id="site-blocker">
         <div class="plugin-detail-visual">
           <div style="width:100%;aspect-ratio:16/10;background:linear-gradient(145deg,#16131f,#0e0c16);border-radius:10px;border:1px solid rgba(255,255,255,0.06);display:flex;flex-direction:column;align-items:center;justify-content:center;color:var(--text-muted);gap:0.6rem;">
             <span style="font-size:3rem;">🚫</span>
@@ -84,7 +142,7 @@
         <div>
           <h3>Support wave.fn</h3>
           <p>If you enjoy the tools, a coffee helps keep development going.</p>
-          <a href="https://paypal.me/AdityaKumarHamirpur" target="_blank" rel="noopener" class="btn btn-coffee">☕ Buy me a coffee</a>
+          <a href="support.html" class="btn btn-coffee">☕ Buy me a coffee</a>
         </div>
       </div>
     </div>
@@ -111,14 +169,16 @@
         <ul>
           <li><a href="about.html">About</a></li>
           <li><a href="contact.html">Contact</a></li>
+          <li><a href="support.html">Support</a></li>
         </ul>
       </div>
       <div>
         <h4>Connect</h4>
         <ul>
           <li><a href="https://www.linkedin.com/in/aditya-kumar-wavefn">LinkedIn</a></li>
-          <li><a href="https://www.instagram.com/killerchiller_beats?igsh=cjQ1ODAyYzRyNWZr">Instagram</a></li>
-          <li><a href="https://paypal.me/AdityaKumarHamirpur" target="_blank" rel="noopener">Buy me a coffee</a></li>
+          <li><a href="https://www.instagram.com/wavefn.dev">Instagram</a></li>
+          <li><a href="https://www.youtube.com/@wavefnhq" target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href="support.html">Buy me a coffee</a></li>
         </ul>
       </div>
     </div>
